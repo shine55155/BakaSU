@@ -5,7 +5,7 @@
     <string name="home_click_to_install">Noklikšķiniet, lai instalētu</string>
     <string name="home_working">Darbojas</string>
     <string name="home_unsupported">Neatbalstīts</string>
-    <string name="home_unsupported_reason">KernelSU atbalsta tikai GKI kodolus</string>
+    <string name="home_unsupported_reason">Jūsu kodolā nav atrasts KernelSU draiveris, nepareizs kodols?</string>
     <string name="home_kernel">Kodols</string>
     <string name="home_manager_version">Pārvaldnieka versija</string>
     <string name="home_selinux_status">SELinux statuss</string>
@@ -41,7 +41,7 @@
     <string name="home_learn_kernelsu">Uzzināt par KernelSU</string>
     <string name="home_click_to_learn_kernelsu">Uzzināt, kā instalēt KernelSU un izmantot moduļus</string>
     <string name="home_support_title">Atbalsti mūs</string>
-    <string name="home_support_content">KernelSU ir un vienmēr būs bezmaksas un atvērtā koda. Tomēr jūs varat parādīt mums, ka jums rūp, veicot ziedojumu.</string>
+    <string name="home_support_content">KernelSU ir un vienmēr būs bezmaksas un atvērtā koda. Tomēr jūs varat parādīt mums, ka jums rūp, veicot ziedojumu</string>
     <string name="profile_default">Noklusējums</string>
     <string name="profile_template">Veidne</string>
     <string name="profile_custom">Pielāgots</string>
@@ -51,8 +51,8 @@
     <string name="profile_umount_modules">Atvienot moduļus</string>
     <string name="failed_to_update_app_profile">Neizdevās atjaunināt lietotnes profilu %s</string>
     <string name="settings_umount_modules_default">Pēc noklusējuma atvienot moduļus</string>
-    <string name="settings_umount_modules_default_summary">Globālā noklusējuma vērtība vienumam “Atvienot moduļus” lietotņu profilos. Ja tas ir iespējots, lietojumprogrammām, kurām nav iestatīts profils, tiks noņemtas visas sistēmas moduļu modifikācijas.</string>
-    <string name="profile_umount_modules_summary">Iespējojot šo opciju, KernelSU varēs atjaunot visus moduļos šīs lietojumprogrammas modificētos failus.</string>
+    <string name="settings_umount_modules_default_summary">Globālā noklusējuma vērtība vienumam “Atvienot moduļus” lietotņu profilos. Ja tas ir iespējots, lietojumprogrammām, kurām nav iestatīts profils, tiks noņemtas visas sistēmas moduļu modifikācijas</string>
+    <string name="profile_umount_modules_summary">Iespējojot šo opciju, KernelSU varēs atjaunot visus moduļos šīs lietojumprogrammas modificētos failus</string>
     <string name="profile_selinux_domain">Domēns</string>
     <string name="profile_selinux_rules">Noteikumi</string>
     <string name="module_update">Atjaunināt</string>
@@ -96,9 +96,9 @@
     <string name="settings_uninstall_temporary">Pagaidu atinstalēšana</string>
     <string name="settings_uninstall_permanent">Neatgriezeniski atinstalēt</string>
     <string name="settings_restore_stock_image">Atjaunot oriģinālo attēlu</string>
-    <string name="settings_uninstall_temporary_message">Īslaicīgi atinstalēt KernelSU, pēc nākamās restartēšanas atjaunot sākotnējo stāvokli.</string>
-    <string name="settings_uninstall_permanent_message">KernelSU (saknes un visu moduļu) pilnīga atinstalēšana.</string>
-    <string name="settings_restore_stock_image_message">Atjaunojot rūpnīcas attēlu (ja ir dublējums), ko parasti izmanto pirms OTA; ja nepieciešams atinstalēt KernelSU, lūdzu, izmantojiet \"Neatgriezeniski atinstalēt\".</string>
+    <string name="settings_uninstall_temporary_message">Īslaicīgi atinstalēt KernelSU, pēc nākamās restartēšanas atjaunot sākotnējo stāvokli</string>
+    <string name="settings_uninstall_permanent_message">KernelSU (saknes un visu moduļu) pilnīga atinstalēšana</string>
+    <string name="settings_restore_stock_image_message">Atjaunojot rūpnīcas attēlu (ja ir dublējums), ko parasti izmanto pirms OTA; ja nepieciešams atinstalēt KernelSU, lūdzu, izmantojiet \"Neatgriezeniski atinstalēt\"</string>
     <string name="flashing">Instalē</string>
     <string name="flash_success">Instalēts veiksmīgi</string>
     <string name="flash_failed">Instalēšana neizdevās</string>
@@ -106,5 +106,39 @@
     <string name="settings_sucompat">Pārvirzīt su bināro failu</string>
     <string name="settings_sucompat_summary">Pārvirzīt /system/bin/su uz ksud lietotnēm, kurām piešķirta Superuser atļauja lietotnes profilā; efektīva tikai jauniem procesiem.</string>
     <string name="settings_kernel_umount">Kodola atvienošana</string>
-    <string name="settings_kernel_umount_summary">Kodola līmeņa atvienošanas uzvedība, ko kontrolē KernelSU</string>
+    <string name="settings_kernel_umount_summary">Atvienojiet moduļus no kodola lietotnes profilā</string>
+    <string name="magica_name" translatable="false">Magica</string>
+    <string name="settings_adb_root" translatable="false">ADB Root</string>
+    <string name="profile" translatable="false">App Profile</string>
+    <string name="predictive_back_animation_miuix" translatable="false">Miuix</string>
+    <string name="repo_api_kernel_su" translatable="false">KernelSU Modules API</string>
+    <string name="susfs_kstat_field_ino" translatable="false">ino</string>
+    <string name="susfs_kstat_field_dev" translatable="false">dev</string>
+    <string name="susfs_kstat_field_nlink" translatable="false">nlink</string>
+    <string name="susfs_kstat_field_size" translatable="false">size</string>
+    <string name="susfs_kstat_field_atime" translatable="false">atime</string>
+    <string name="susfs_kstat_field_atime_nsec" translatable="false">atime_nsec</string>
+    <string name="susfs_kstat_field_mtime" translatable="false">mtime</string>
+    <string name="susfs_kstat_field_mtime_nsec" translatable="false">mtime_nsec</string>
+    <string name="susfs_kstat_field_ctime" translatable="false">ctime</string>
+    <string name="susfs_kstat_field_ctime_nsec" translatable="false">ctime_nsec</string>
+    <string name="susfs_kstat_field_blocks" translatable="false">blocks</string>
+    <string name="susfs_kstat_field_blksize" translatable="false">blksize</string>
+    <string name="project_url" translatable="false">https://github.com/Baka-SU/BakaSU</string>
+    <string name="app_version" translatable="false">%1$s (%2$d)</string>
+    <string name="palette_tonal_spot" translatable="false">Tonal Spot</string>
+    <string name="palette_neutral" translatable="false">Neutral</string>
+    <string name="palette_vibrant" translatable="false">Vibrant</string>
+    <string name="palette_expressive" translatable="false">Expressive</string>
+    <string name="palette_rainbow" translatable="false">Rainbow</string>
+    <string name="palette_fruit_salad" translatable="false">Fruit Salad</string>
+    <string name="palette_monochrome" translatable="false">Monochrome</string>
+    <string name="palette_fidelity" translatable="false">Fidelity</string>
+    <string name="palette_content" translatable="false">Content</string>
+    <string name="palette_cmf" translatable="false">CMF</string>
+    <string name="color_spec" translatable="false">Spec %1$s</string>
+    <string name="telegram_group_url" translatable="false">https://t.me/BakaSU_Grp</string>
+    <string name="susfs_standard_uname" translatable="false">Uname</string>
+    <string name="dynamic_manager_source_toolkit" translatable="false">KernelSU Toolkit</string>
+    <string name="susfs_standard_cmdline_or_bootconfig" translatable="false">Cmdline / Bootconfig</string>
 </resources>

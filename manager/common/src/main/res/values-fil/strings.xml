@@ -5,20 +5,20 @@
     <string name="home_click_to_install">Pindutin para mag-install</string>
     <string name="home_working">Gumagana</string>
     <string name="home_unsupported">Hindi Suportado</string>
-    <string name="home_unsupported_reason">Sinusuportahan lang ng KernelSU ang mga kernel ng GKI ngayon</string>
+    <string name="home_unsupported_reason">Walang KernelSU driver na natukoy sa iyong kernel, mali ba ang kernel?</string>
     <string name="home_manager_version">Bersyon ng Manager</string>
     <string name="home_selinux_status">Estado ng SELinux</string>
     <string name="selinux_status_disabled">Nakapatay</string>
     <string name="selinux_status_enforcing">Pinapatakbo</string>
-    <string name="selinux_status_permissive">Permissive</string>
+    <string name="selinux_status_permissive">Permisibo</string>
     <string name="unknown">Hindi matukoy</string>
-    <string name="superuser">Superuser</string>
+    <string name="superuser">Supergumagamit</string>
     <string name="module_failed_to_enable">Nabigong paganahin ang modyul: %s</string>
     <string name="module_failed_to_disable">Nabigong i-disable ang modyul: %s</string>
     <string name="module_empty">Walang naka-install na modyul</string>
     <string name="module">Modyul</string>
-    <string name="module_sort_action_first">Sort (Action first)</string>
-    <string name="module_sort_enabled_first">Sort (Enabled first)</string>
+    <string name="module_sort_action_first">Ayusin (Aksiyon muna)</string>
+    <string name="module_sort_enabled_first">Ayusin (Naka-enable muna)</string>
     <string name="uninstall">I-uninstall</string>
     <string name="install">I-install</string>
     <string name="reboot">I-reboot</string>
@@ -36,21 +36,21 @@
     <string name="module_author">May-akda</string>
     <string name="show_system_apps">Ipakita ang mga application ng system</string>
     <string name="send_log">Magpadala ng Log</string>
-    <string name="safe_mode">Safe mode</string>
+    <string name="safe_mode">Ligtas na mode</string>
     <string name="reboot_to_apply">I-reboot para umepekto</string>
     <string name="module_magisk_conflict">Hindi pinagana ang mga modyul dahil salungat ito sa Magisk!</string>
     <string name="home_learn_kernelsu">Alamin ang KernelSU</string>
     <string name="home_click_to_learn_kernelsu">Matutunan kung paano mag-install ng KernelSU at gumamit ng mga modyul</string>
     <string name="home_support_title">Suportahan Kami</string>
-    <string name="home_support_content">Ang KernelSU ay, at palaging magiging, libre, at open source. Gayunpaman, maaari mong ipakita sa amin na nagmamalasakit ka sa pamamagitan ng pagbibigay ng donasyon.</string>
+    <string name="home_support_content">Ang KernelSU ay, at palaging magiging, libre, at open source. Gayunpaman, maaari mong ipakita sa amin na nagmamalasakit ka sa pamamagitan ng pagbibigay ng donasyon</string>
     <string name="profile_groups">Mga Grupo</string>
     <string name="profile_capabilities">Mga Kakayanan</string>
     <string name="profile_selinux_context">Konteksto ng SELinux</string>
     <string name="profile_umount_modules">I-unmount ang mga modyul</string>
     <string name="failed_to_update_app_profile">Nabigong i-update ang App Profile para sa %s</string>
-    <string name="settings_umount_modules_default">Umount modules by default</string>
-    <string name="settings_umount_modules_default_summary">Ang pangkalahatang default na halaga para sa \"Umount modules\" sa Mga Profile ng App. Kung pinagana, aalisin nito ang lahat ng mga pagbabago sa modyul sa system para sa mga aplikasyon na walang hanay ng Profile.</string>
-    <string name="profile_umount_modules_summary">Ang pagpapagana sa opsyong ito ay magbibigay-daan sa KernelSU na ibalik ang anumang binagong file ng mga modyul para sa aplikasyon na ito.</string>
+    <string name="settings_umount_modules_default">I-unmount ang mga module bilang default</string>
+    <string name="settings_umount_modules_default_summary">Ang pangkalahatang default na halaga para sa \"Umount modules\" sa Mga Profile ng App. Kung pinagana, aalisin nito ang lahat ng mga pagbabago sa modyul sa system para sa mga aplikasyon na walang hanay ng Profile</string>
+    <string name="profile_umount_modules_summary">Ang pagpapagana sa opsyong ito ay magbibigay-daan sa KernelSU na ibalik ang anumang binagong file ng mga modyul para sa aplikasyon na ito</string>
     <string name="profile_selinux_rules">Mga Tuntunin</string>
     <string name="module_update">Update</string>
     <string name="module_downloading">Nagda-download ng modyul: %s</string>
@@ -65,4 +65,73 @@
     <string name="settings_sucompat_summary">Payagan ang root access gamit ang /system/bin/su, sa mga bagong proseso.</string>
     <string name="home_kernel">Bersyon ng Kernel</string>
     <string name="home_susfs_version">Bersyon ng SuSFS</string>
+    <string name="home_seccomp_status">Estado ng Seccomp</string>
+    <string name="seccomp_status_disabled">Naka-disable</string>
+    <string name="seccomp_status_strict">Mahigpit</string>
+    <string name="seccomp_status_filter">Filter</string>
+    <string name="sulog_log_files">Mga file ng log</string>
+    <string name="sulog">SU log</string>
+    <string name="sulog_failed_to_load">Nabigong i-load ang SU log</string>
+    <string name="sulog_disabled_title">Hindi naka-enable ang SU log</string>
+    <string name="sulog_unsupported_title">Hindi sinusuportahan ang SU log</string>
+    <string name="sulog_filter_title">I-filter ayon sa uri</string>
+    <string name="sulog_enable_action">Paganahin</string>
+    <string name="sulog_filter_sucompat">Klasikong SU</string>
+    <string name="sulog_filter_ioctl_grant_root">Pagbigay ng root</string>
+    <string name="sulog_filter_daemon_restart">Pag-restart ng daemon</string>
+    <string name="sulog_event_dropped">Nawalang event</string>
+    <string name="sulog_drop_count">Nawala ang %s</string>
+    <string name="sulog_daemon_restart_count">restart #%s</string>
+    <string name="sulog_entry_unknown_event">Hindi matukoy na event</string>
+    <string name="module_sort_star_first">Ayusin (Mga star muna)</string>
+    <string name="reboot_soft">Soft restart</string>
+    <string name="about_app_icon"><![CDATA[Ang mga icon ay ALL RIGHTS RESERVED at ang copyright ay pag-aari ni %1$s]]></string>
+    <string name="get_source_code_detail">Suriin ang source code sa GitHub</string>
+    <string name="join_telegram_group">Sumali sa komunidad</string>
+    <string name="open_source_license">Lisensya ng Open Source</string>
+    <string name="join_telegram_group_detail">Sumali sa aming channel sa Telegram</string>
+    <string name="open_source_license_settings_description">Tingnan ang mga third-party na open-source library at ang kanilang mga lisensya</string>
+    <string name="get_source_code">Suriin ang source code</string>
+    <string name="visit_home_page">Bisitahin ang Home Page</string>
+    <string name="learn_more">Matuto pa</string>
+    <string name="seccomp_status_not_supported">Hindi suportado</string>
+    <string name="seccomp_status_unknown">Hindi matukoy</string>
+    <string name="sulog_clean_title">Linisin ang log</string>
+    <string name="sulog_filter_root_execve">Root execve</string>
+    <string name="sulog_search_placeholder">Maghanap sa log</string>
+    <string name="module_repo">Repo ng Modyul</string>
+    <string name="magica_name" translatable="false">Magica</string>
+    <string name="settings_adb_root" translatable="false">ADB Root</string>
+    <string name="profile" translatable="false">App Profile</string>
+    <string name="predictive_back_animation_miuix" translatable="false">Miuix</string>
+    <string name="susfs_standard_uname" translatable="false">Uname</string>
+    <string name="dynamic_manager_source_toolkit" translatable="false">KernelSU Toolkit</string>
+    <string name="susfs_kstat_field_ino" translatable="false">ino</string>
+    <string name="susfs_kstat_field_dev" translatable="false">dev</string>
+    <string name="susfs_kstat_field_nlink" translatable="false">nlink</string>
+    <string name="susfs_kstat_field_size" translatable="false">size</string>
+    <string name="susfs_kstat_field_atime" translatable="false">atime</string>
+    <string name="susfs_kstat_field_atime_nsec" translatable="false">atime_nsec</string>
+    <string name="susfs_kstat_field_mtime" translatable="false">mtime</string>
+    <string name="susfs_kstat_field_mtime_nsec" translatable="false">mtime_nsec</string>
+    <string name="susfs_kstat_field_ctime" translatable="false">ctime</string>
+    <string name="susfs_kstat_field_ctime_nsec" translatable="false">ctime_nsec</string>
+    <string name="susfs_kstat_field_blocks" translatable="false">blocks</string>
+    <string name="susfs_kstat_field_blksize" translatable="false">blksize</string>
+    <string name="project_url" translatable="false">https://github.com/Baka-SU/BakaSU</string>
+    <string name="app_version" translatable="false">%1$s (%2$d)</string>
+    <string name="palette_tonal_spot" translatable="false">Tonal Spot</string>
+    <string name="palette_neutral" translatable="false">Neutral</string>
+    <string name="palette_vibrant" translatable="false">Vibrant</string>
+    <string name="palette_expressive" translatable="false">Expressive</string>
+    <string name="palette_rainbow" translatable="false">Rainbow</string>
+    <string name="palette_fruit_salad" translatable="false">Fruit Salad</string>
+    <string name="palette_monochrome" translatable="false">Monochrome</string>
+    <string name="palette_fidelity" translatable="false">Fidelity</string>
+    <string name="palette_content" translatable="false">Content</string>
+    <string name="palette_cmf" translatable="false">CMF</string>
+    <string name="color_spec" translatable="false">Spec %1$s</string>
+    <string name="telegram_group_url" translatable="false">https://t.me/BakaSU_Grp</string>
+    <string name="repo_api_kernel_su" translatable="false">KernelSU Modules API</string>
+    <string name="susfs_standard_cmdline_or_bootconfig" translatable="false">Cmdline / Bootconfig</string>
 </resources>

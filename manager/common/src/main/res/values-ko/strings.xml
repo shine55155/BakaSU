@@ -6,7 +6,7 @@
     <string name="home_click_to_install">이 곳을 눌러 설치하기</string>
     <string name="home_working">정상 작동 중</string>
     <string name="home_unsupported">지원되지 않음</string>
-    <string name="home_unsupported_reason">KernelSU는 현재 GKI 커널만 지원합니다</string>
+    <string name="home_unsupported_reason">커널에서 KernelSU 드라이버가 감지되지 않았습니다. 잘못된 커널인가요?</string>
     <string name="home_kernel">커널</string>
     <string name="home_susfs_version">SuSFS 버전</string>
     <string name="home_manager_version">매니저 버전</string>
@@ -35,7 +35,7 @@
     <string name="reboot_edl">EDL 모드로 다시 시작</string>
     <string name="about">정보</string>
     <string name="module_uninstall_confirm">%s 모듈을 삭제할까요?</string>
-    <string name="metamodule_uninstall_confirm">%s 모듈을 제거할까요? 이 작업은 모든 모듈에 영향을 미치며, 메타 모듈에서 제공하는 특정 기능(마운트 등)이 더 이상 작동하지 않습니다.</string>
+    <string name="metamodule_uninstall_confirm">%s 모듈을 제거할까요? 이 작업은 모든 모듈에 영향을 미치며, 메타 모듈에서 제공하는 특정 기능(마운트 등)이 더 이상 작동하지 않습니다</string>
     <string name="module_uninstall_success">%s 모듈 삭제됨</string>
     <string name="module_uninstall_failed">모듈 삭제 실패: %s</string>
     <string name="module_version">버전</string>
@@ -48,7 +48,7 @@
     <string name="home_learn_kernelsu">KernelSU 알아보기</string>
     <string name="home_click_to_learn_kernelsu">KernelSU 설치 방법과 모듈 사용 방법을 확인합니다</string>
     <string name="home_support_title">지원이 필요합니다</string>
-    <string name="home_support_content">KernelSU는 지금도, 앞으로도 항상 무료이며 오픈 소스로 유지됩니다. 기부를 통해 여러분의 관심을 보여주세요.</string>
+    <string name="home_support_content">KernelSU는 지금도, 앞으로도 항상 무료이며 오픈 소스로 유지됩니다. 기부를 통해 여러분의 관심을 보여주세요</string>
     <string name="profile_default">기본값</string>
     <string name="profile_template">템플릿</string>
     <string name="profile_custom">사용자 지정</string>
@@ -61,17 +61,17 @@
     <string name="profile_selinux_context">SELinux 컨텍스트</string>
     <string name="profile_umount_modules">모듈 사용 해제</string>
     <string name="failed_to_update_app_profile">%s에 대한 앱 프로필 업데이트 실패</string>
-    <string name="debug_version_notice">현재 매니저의 DEBUG 빌드를 사용 중입니다. DEBUG 버전이 무엇인지 모른다면 즉시 RELEASE 빌드로 전환하세요.</string>
+    <string name="debug_version_notice">현재 매니저의 DEBUG 빌드를 사용 중입니다. DEBUG 버전이 무엇인지 모른다면 즉시 RELEASE 빌드로 전환하세요</string>
     <string name="settings_umount_modules_default">기본값으로 모듈 사용 해제</string>
-    <string name="settings_umount_modules_default_summary">앱 프로필 메뉴의 \"모듈 마운트 해제\" 설정에 대한 전역 기본값을 설정합니다. 활성화 시, 개별 프로필이 설정되지 않은 앱은 시스템에 대한 모듈의 모든 수정사항이 적용되지 않습니다.</string>
-    <string name="profile_umount_modules_summary">이 옵션이 활성화되면, KernelSU는 이 앱에 대한 모듈의 모든 수정사항을 복구합니다.</string>
+    <string name="settings_umount_modules_default_summary">앱 프로필 메뉴의 \"모듈 마운트 해제\" 설정에 대한 전역 기본값을 설정합니다. 활성화 시, 개별 프로필이 설정되지 않은 앱은 시스템에 대한 모듈의 모든 수정사항이 적용되지 않습니다</string>
+    <string name="profile_umount_modules_summary">이 옵션이 활성화되면, KernelSU는 이 앱에 대한 모듈의 모든 수정사항을 복구합니다</string>
     <string name="profile_selinux_domain">도메인</string>
     <string name="profile_selinux_rules">규칙</string>
     <string name="module_update">업데이트</string>
     <string name="module_downloading">모듈 받는 중: %s</string>
     <string name="module_start_downloading">다운로드 시작: %s</string>
     <string name="module_action_success">모듈 작업이 실행되었습니다.</string>
-    <string name="new_version_available">새 버전: %s이 사용 가능합니다, 여기를 눌러 업그레이드하세요.</string>
+    <string name="new_version_available">새 버전: %s이 사용 가능합니다, 여기를 눌러 업그레이드하세요</string>
     <string name="launch_app">실행</string>
     <string name="force_stop_app" formatted="false">강제 중지</string>
     <string name="restart_app">다시 시작</string>
@@ -107,16 +107,16 @@
     <string name="install_next">다음</string>
     <string name="install_select_partition">파티션 선택</string>
     <string name="install_upload_lkm_file">로컬 LKM 파일 사용</string>
-    <string name="install_only_support_ko_file">.ko 파일만 지원됩니다.</string>
+    <string name="install_only_support_ko_file">.ko 파일만 지원됩니다</string>
     <string name="select_file_tip">%1$s 파티션 이미지 권장됨</string>
     <string name="select_kmi">KMI 선택</string>
     <string name="settings_uninstall">삭제</string>
     <string name="settings_uninstall_temporary">임시적 삭제</string>
     <string name="settings_uninstall_permanent">영구적 삭제</string>
     <string name="settings_restore_stock_image">순정 이미지 복구</string>
-    <string name="settings_uninstall_temporary_message">임시적으로 KernelSU를 삭제하고, 다음 재부팅에 원래대로 복구합니다.</string>
-    <string name="settings_uninstall_permanent_message">완전히, 그리고 영구히 KernelSU (루트 및 모든 모듈)를 삭제합니다.</string>
-    <string name="settings_restore_stock_image_message">순정 이미지 복구 (백업이 존재한다면), OTA 전에 사용합니다; KernelSU를 삭제해야 한다면, \"영구적 삭제\"를 사용해 주세요.</string>
+    <string name="settings_uninstall_temporary_message">임시적으로 KernelSU를 삭제하고, 다음 재부팅에 원래대로 복구합니다</string>
+    <string name="settings_uninstall_permanent_message">완전히, 그리고 영구히 KernelSU (루트 및 모든 모듈)를 삭제합니다</string>
+    <string name="settings_restore_stock_image_message">순정 이미지 복구 (백업이 존재한다면), OTA 전에 사용합니다; KernelSU를 삭제해야 한다면, \"영구적 삭제\"를 사용해 주세요</string>
     <string name="flashing">플래시 중</string>
     <string name="flash_success">플래시 성공</string>
     <string name="flash_failed">플래시 실패</string>
@@ -132,32 +132,32 @@
     <string name="backup_allowlist">허용 목록 백업</string>
     <string name="restore_allowlist">허용 목록 복원</string>
     <string name="settings_custom_background">사용자 지정 앱 배경</string>
-    <string name="settings_custom_background_summary">배경으로 사용할 이미지를 선택합니다.</string>
+    <string name="settings_custom_background_summary">배경으로 사용할 이미지를 선택합니다</string>
     <string name="settings_card_alpha">카드 투명도</string>
     <string name="home_android_version">Android 버전</string>
     <string name="home_device_model">기기 모델</string>
-    <string name="su_not_allowed">%s에 슈퍼유저 권한을 부여할 수 없습니다.</string>
+    <string name="su_not_allowed">%s에 슈퍼유저 권한을 부여할 수 없습니다</string>
     <string name="settings_sucompat">기존 su 명령</string>
-    <string name="settings_sucompat_summary">/system/bin/su를 통한 루트 권한 획득 허용 (새 프로세스 전용)</string>
+    <string name="settings_sucompat_summary">/system/bin/su를 통한 루트 권한 획득 허용 (새 프로세스 전용).</string>
     <string name="settings_kernel_umount">모듈 언마운트</string>
     <string name="settings_kernel_umount_summary">앱 프로필에 따라 커널에서 모듈을 언마운트합니다</string>
-    <string name="feature_status_unsupported_summary">커널이 이 기능을 지원하지 않습니다.</string>
+    <string name="feature_status_unsupported_summary">커널이 이 기능을 지원하지 않습니다</string>
     <string name="settings_mode_disable_until_reboot">다시 시작할 때까지 비활성화</string>
     <string name="settings_mode_disable_always">항상 비활성화</string>
-    <string name="feature_status_managed_summary">이 기능은 모듈에서 관리합니다.</string>
+    <string name="feature_status_managed_summary">이 기능은 모듈에서 관리합니다</string>
     <string name="settings_mode_default">기본값</string>
     <string name="simple_mode">간소화 모드</string>
-    <string name="simple_mode_summary">켜져 있을 때 불필요한 카드를 숨깁니다.</string>
+    <string name="simple_mode_summary">켜져 있을 때 불필요한 카드를 숨깁니다</string>
     <string name="theme_mode">테마</string>
     <string name="theme_follow_system">시스템 설정</string>
     <string name="theme_light">라이트</string>
     <string name="theme_dark">다크</string>
     <string name="dynamic_color_title">다이내믹 컬러</string>
-    <string name="dynamic_color_summary">시스템 테마를 사용하는 다이내믹 컬러입니다.</string>
+    <string name="dynamic_color_summary">시스템 테마를 사용하는 다이내믹 컬러입니다</string>
     <string name="choose_theme_color">테마 색상 선택</string>
     <string name="horizon_kernel">Anykernel3 설치</string>
     <string name="horizon_kernel_summary">AnyKernel3 커널 파일 플래싱</string>
-    <string name="root_required">ROOT 권한이 필요합니다.</string>
+    <string name="root_required">루트 권한이 필요합니다</string>
     <string name="failed_reboot">다시 시작 실패</string>
     <string name="custom_settings">사용자 지정 설정</string>
     <string name="theme_color">테마 색상</string>
@@ -185,10 +185,10 @@
     <string name="icon_switch_title">대체 아이콘</string>
     <string name="icon_switched">아이콘 변경됨</string>
     <string name="module_webui_alert">%s 모듈의 메시지</string>
-    <string name="no_such_module">%s 모듈이 존재하지 않습니다.</string>
-    <string name="module_unavailable">%s 모듈이 비활성화되었거나 제거 대기 중입니다.</string>
+    <string name="no_such_module">%s 모듈이 존재하지 않습니다</string>
+    <string name="module_unavailable">%s 모듈이 비활성화되었거나 제거 대기 중입니다</string>
     <string name="app_dpi_title">적용된 DPI</string>
-    <string name="app_dpi_summary">현재 앱의 화면 표시 밀도만 조정합니다.</string>
+    <string name="app_dpi_summary">현재 앱의 화면 표시 밀도만 조정합니다</string>
     <string name="dpi_size_small">작게</string>
     <string name="dpi_size_medium">보통</string>
     <string name="dpi_size_large">크게</string>
@@ -199,30 +199,30 @@
     <string name="language_system_default">시스템 설정</string>
     <string name="settings_background_dim">배경 밝기 조정</string>
     <string name="error_code">오류 코드</string>
-    <string name="check_log">로그를 확인하세요.</string>
+    <string name="check_log">로그를 확인하세요</string>
     <string name="installing_module">모듈 설치 중 %1$d/%2$d</string>
     <plurals name="module_failed_count">
-        <item quantity="other">%d개의 새 모듈 설치에 실패했습니다.</item>
+        <item quantity="other">%d개의 새 모듈 설치에 실패했습니다</item>
     </plurals>
     <string name="warning_of_meta_module_title">메타 모듈 필요</string>
-    <string name="warning_of_meta_module_summary">이 모듈은 /system 마운트를 시도하며, 메타 모듈이 이를 처리합니다. 메타 모듈이 없으면 작동하지 않을 수 있습니다.</string>
+    <string name="warning_of_meta_module_summary">이 모듈은 /system 마운트를 시도하며, 메타 모듈이 이를 처리합니다. 메타 모듈이 없으면 작동하지 않을 수 있습니다</string>
     <string name="persistent">영구적</string>
     <string name="temporary">일시적</string>
     <string name="susfs_config_title">SuSFS 구성</string>
     <string name="susfs_config_setting_title">SuSFS 구성</string>
     <string name="module_update_json">업데이트 JSON</string>
-    <string name="module_update_json_copied">업데이트 JSON URL이 클립보드에 복사되었습니다.</string>
+    <string name="module_update_json_copied">업데이트 JSON URL이 클립보드에 복사되었습니다</string>
     <string name="show_more_module_info">추가 모듈 정보 표시</string>
-    <string name="show_more_module_info_summary">업데이트 JSON URL과 같은 추가 모듈 정보를 표시합니다.</string>
+    <string name="show_more_module_info_summary">업데이트 JSON URL과 같은 추가 모듈 정보를 표시합니다</string>
     <string name="add">추가</string>
     <string name="kstat_config_description_title">Kstat 구성 설명</string>
     <string name="kstat_config_description_add_statically">• add_sus_kstat_statically: 파일/디렉터리의 정적 stat 정보</string>
     <string name="kstat_config_description_add">• add_sus_kstat: 바인드 마운트 전 경로를 추가하여 원본 stat 정보 저장</string>
     <string name="kstat_config_description_update">• update_sus_kstat: 크기와 블록은 유지한 채 대상 ino 업데이트</string>
     <string name="kstat_config_description_update_full_clone">• update_sus_kstat_full_clone: 다른 원본 값은 유지한 채 ino만 업데이트</string>
-    <string name="susfs_backup_description">모든 SuSFS 구성의 백업을 만듭니다. 백업 파일에는 모든 설정, 경로 및 구성이 포함됩니다.</string>
+    <string name="susfs_backup_description">모든 SuSFS 구성의 백업을 만듭니다. 백업 파일에는 모든 설정, 경로 및 구성이 포함됩니다</string>
     <string name="restore">복원</string>
-    <string name="susfs_restore_description">백업 파일에서 SuSFS 구성을 복원합니다. 이렇게 하면 모든 현재 설정을 덮어씁니다.</string>
+    <string name="susfs_restore_description">백업 파일에서 SuSFS 구성을 복원합니다. 이렇게 하면 모든 현재 설정을 덮어씁니다</string>
     <string name="delete">삭제</string>
     <string name="search_apps">앱 검색</string>
     <string name="search_modules">모듈 검색</string>
@@ -231,7 +231,7 @@
     <string name="dynamic_manager_disabled">비활성화됨</string>
     <string name="signature_size">동적 매니저 서명 크기</string>
     <string name="signature_hash">동적 매니저 서명 해시</string>
-    <string name="hash_must_be_64_chars">해시는 64자의 16진수여야 합니다.</string>
+    <string name="hash_must_be_64_chars">해시는 64자의 16진수여야 합니다</string>
     <string name="dynamic_manager_set_success">동적 매니저 구성 설정됨</string>
     <string name="dynamic_manager_set_failed">동적 매니저 구성 설정 실패</string>
     <string name="dynamic_manager_disabled_success">동적 매니저 비활성화됨</string>
@@ -244,7 +244,7 @@
     <string name="home_zygisk_implement">Zygisk 구현</string>
     <string name="home_meta_module_implement">메타 모듈 구현</string>
     <string name="sus_loop_paths_description_title">루프 경로 구성</string>
-    <string name="sus_loop_paths_description_text">루프 경로는 비-ROOT 사용자 앱이나 격리된 서비스가 시작될 때마다 SUS_PATH로 다시 지정됩니다. 이는 추가된 경로의 inode 상태가 초기화되거나 커널에서 inode가 다시 생성되는 문제를 해결하는 데 도움이 됩니다.</string>
+    <string name="sus_loop_paths_description_text">루프 경로는 비-ROOT 사용자 앱이나 격리된 서비스가 시작될 때마다 SUS_PATH로 다시 지정됩니다. 이는 추가된 경로의 inode 상태가 초기화되거나 커널에서 inode가 다시 생성되는 문제를 해결하는 데 도움이 됩니다</string>
     <string name="home_hook_type">Hook 유형</string>
     <string name="confirm_installation">설치 확인</string>
     <plurals name="confirm_multiple_installation">
@@ -260,12 +260,12 @@
     <string name="author">제작자</string>
     <string name="description">설명</string>
     <string name="supported_devices">지원 기기</string>
-    <string name="sus_maps_description_title">/proc/self/의 다양한 맵에서 mmap된 실제 파일을 숨깁니다.</string>
-    <string name="sus_maps_description_text">메모리 매핑의 실제 파일 경로를 /proc/self/[maps|smaps|smaps_rollup|map_files|mem|pagemap]에서 숨깁니다. 참고: 이 기능은 익명 메모리 매핑을 숨기거나 삽입된 라이브러리 자체로 인한 인라인 Hook 또는 PLT Hook을 숨길 수 없습니다.</string>
-    <string name="sus_maps_warning">중요 공지: 인젝션 감지 메커니즘이 잘 구현된 앱의 경우, 이 기능이 감지를 효과적으로 우회하지 못할 수 있습니다.</string>
-    <string name="sus_maps_debug_info">먼저 ps -enf를 사용하여 대상 앱의 PID 및 UID를 찾은 다음 /proc/&lt;pid&gt;/maps의 관련 경로를 확인하고, 기기 번호를 /proc/1/mountinfo와 비교하여 일치하는지 확인하세요. 기기 번호가 일치해야 맵 숨기기 기능이 제대로 작동할 수 있습니다.</string>
+    <string name="sus_maps_description_title">/proc/self/의 다양한 맵에서 mmap된 실제 파일을 숨깁니다</string>
+    <string name="sus_maps_description_text">메모리 매핑의 실제 파일 경로를 /proc/self/[maps|smaps|smaps_rollup|map_files|mem|pagemap]에서 숨깁니다. 참고: 이 기능은 익명 메모리 매핑을 숨기거나 삽입된 라이브러리 자체로 인한 인라인 Hook 또는 PLT Hook을 숨길 수 없습니다</string>
+    <string name="sus_maps_warning">중요 공지: 인젝션 감지 메커니즘이 잘 구현된 앱의 경우, 이 기능이 감지를 효과적으로 우회하지 못할 수 있습니다</string>
+    <string name="sus_maps_debug_info">먼저 ps -enf를 사용하여 대상 앱의 PID 및 UID를 찾은 다음 /proc/&lt;pid&gt;/maps의 관련 경로를 확인하고, 기기 번호를 /proc/1/mountinfo와 비교하여 일치하는지 확인하세요. 기기 번호가 일치해야 맵 숨기기 기능이 제대로 작동할 수 있습니다</string>
     <string name="umount_path_manager">마운트 해제 경로 관리</string>
-    <string name="umount_path_manager_summary">커널 마운트 해제 경로를 관리합니다.</string>
+    <string name="umount_path_manager_summary">커널 마운트 해제 경로를 관리합니다</string>
     <string name="no_any_umount_path">마운트 해제 경로 없음</string>
     <string name="add_umount_path">마운트 해제 경로 추가</string>
     <string name="mount_path">마운트 경로</string>
@@ -285,7 +285,7 @@
     <string name="no_meta_module_installed">메타 모듈이 설치되지 않아 모듈이 마운트되지 않음</string>
     <string name="network_offline">오프라인 상태</string>
     <string name="network_retry">다시 시도</string>
-    <string name="please_check_network">인터넷 연결을 확인하고 다시 시도하세요.</string>
+    <string name="please_check_network">인터넷 연결을 확인하고 다시 시도하세요</string>
     <string name="confirm_install_module_title">%s 모듈을 설치할까요?</string>
     <string name="open_module_home_page">브라우저에서 모듈 홈페이지 열기</string>
     <string name="readme">설명</string>
@@ -302,9 +302,9 @@
     <string name="module_shortcut_name_label">바로가기 이름</string>
     <string name="module_shortcut_icon_pick">사용자 지정 아이콘 선택</string>
     <string name="module_shortcut_not_supported">런처가 데스크탑 바로가기를 지원하지 않습니다.</string>
-    <string name="module_shortcut_should_not_empty">데스크탑 바로가기는 비워둘 수 없습니다.</string>
+    <string name="module_shortcut_should_not_empty">데스크탑 바로가기는 비워둘 수 없습니다</string>
     <string name="module_shortcut_created">데스크탑에 바로가기를 만들었습니다.</string>
-    <string name="module_shortcut_updated">바로가기 업데이트됨</string>
+    <string name="module_shortcut_updated">바로가기 업데이트됨.</string>
     <string name="module_shortcut_delete">바로가기 삭제</string>
     <string name="module_shortcut_permission_tip_xiaomi">Xiaomi 설정에서 이 앱에 대한 \"데스크탑 바로가기 만들기\" 권한을 활성화하세요.</string>
     <string name="module_shortcut_permission_tip_oppo">OPPO 설정에서 이 앱에 대한 \"데스크탑 바로가기\" 권한을 활성화하세요.</string>
@@ -361,4 +361,38 @@
     <string name="settings_selinux_hide_failed">오류: %d</string>
     <string name="home_learn_kernelsu_url">https://kernelsu.org/guide/what-is-kernelsu.html</string>
     <string name="profile_flags">플래그</string>
+    <string name="magica_name" translatable="false">Magica</string>
+    <string name="settings_adb_root" translatable="false">ADB Root</string>
+    <string name="profile" translatable="false">App Profile</string>
+    <string name="predictive_back_animation_miuix" translatable="false">Miuix</string>
+    <string name="repo_api_kernel_su" translatable="false">KernelSU Modules API</string>
+    <string name="susfs_kstat_field_ino" translatable="false">ino</string>
+    <string name="susfs_kstat_field_dev" translatable="false">dev</string>
+    <string name="susfs_kstat_field_nlink" translatable="false">nlink</string>
+    <string name="susfs_kstat_field_size" translatable="false">size</string>
+    <string name="susfs_kstat_field_atime" translatable="false">atime</string>
+    <string name="susfs_kstat_field_atime_nsec" translatable="false">atime_nsec</string>
+    <string name="susfs_kstat_field_mtime" translatable="false">mtime</string>
+    <string name="susfs_kstat_field_mtime_nsec" translatable="false">mtime_nsec</string>
+    <string name="susfs_kstat_field_ctime" translatable="false">ctime</string>
+    <string name="susfs_kstat_field_ctime_nsec" translatable="false">ctime_nsec</string>
+    <string name="susfs_kstat_field_blocks" translatable="false">blocks</string>
+    <string name="susfs_kstat_field_blksize" translatable="false">blksize</string>
+    <string name="project_url" translatable="false">https://github.com/Baka-SU/BakaSU</string>
+    <string name="app_version" translatable="false">%1$s (%2$d)</string>
+    <string name="palette_tonal_spot" translatable="false">Tonal Spot</string>
+    <string name="palette_neutral" translatable="false">Neutral</string>
+    <string name="palette_vibrant" translatable="false">Vibrant</string>
+    <string name="palette_expressive" translatable="false">Expressive</string>
+    <string name="palette_rainbow" translatable="false">Rainbow</string>
+    <string name="palette_fruit_salad" translatable="false">Fruit Salad</string>
+    <string name="palette_monochrome" translatable="false">Monochrome</string>
+    <string name="palette_fidelity" translatable="false">Fidelity</string>
+    <string name="palette_content" translatable="false">Content</string>
+    <string name="palette_cmf" translatable="false">CMF</string>
+    <string name="color_spec" translatable="false">Spec %1$s</string>
+    <string name="telegram_group_url" translatable="false">https://t.me/BakaSU_Grp</string>
+    <string name="susfs_standard_uname" translatable="false">Uname</string>
+    <string name="dynamic_manager_source_toolkit" translatable="false">KernelSU Toolkit</string>
+    <string name="susfs_standard_cmdline_or_bootconfig" translatable="false">Cmdline / Bootconfig</string>
 </resources>

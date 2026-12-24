@@ -5,7 +5,7 @@
     <string name="home_click_to_install">Klik for at installere</string>
     <string name="home_working">Arbejder</string>
     <string name="home_unsupported">Ikke understøttet</string>
-    <string name="home_unsupported_reason">KernelSU understøtter kun GKI kernels</string>
+    <string name="home_unsupported_reason">Der blev ikke fundet nogen KernelSU-driver på din kerne, forkert kerne?</string>
     <string name="selinux_status_disabled">Deaktiveret</string>
     <string name="selinux_status_enforcing">Håndhævende</string>
     <string name="selinux_status_permissive">Tilladende</string>
@@ -36,7 +36,7 @@
     <string name="home_learn_kernelsu">Lær KernelSU</string>
     <string name="home_click_to_learn_kernelsu">Lær hvordan man installerer KernelSU og moduler</string>
     <string name="home_support_title">Støt Os</string>
-    <string name="home_support_content">KernelSU er, og vil altid være gratis og open source. Du kan stadig vise os din støtte ved at donere.</string>
+    <string name="home_support_content">KernelSU er, og vil altid være gratis og open source. Du kan stadig vise os din støtte ved at donere</string>
     <string name="profile_template">Skabelon</string>
     <string name="profile_custom">Brugerdefineret</string>
     <string name="profile_groups">Grupper</string>
@@ -45,8 +45,8 @@
     <string name="profile_umount_modules">Afmonteret moduler</string>
     <string name="failed_to_update_app_profile">Opdatering af App Profil for %s fejlede</string>
     <string name="settings_umount_modules_default">Afmontere moduler som standard</string>
-    <string name="settings_umount_modules_default_summary">Den globale standard værdi for \"Afmonter moduler\" i App Profiler. Hvis aktiveret vil den fjerne alle modulers modifikationer til system applikationerne der ikke har en sat Profil.</string>
-    <string name="profile_umount_modules_summary">Aktivering af denne indstilling vil tillade KernelSU at gendanne hvilken som helst modificeret filer af modulet for denne applikation.</string>
+    <string name="settings_umount_modules_default_summary">Den globale standard værdi for \"Afmonter moduler\" i App Profiler. Hvis aktiveret vil den fjerne alle modulers modifikationer til system applikationerne der ikke har en sat Profil</string>
+    <string name="profile_umount_modules_summary">Aktivering af denne indstilling vil tillade KernelSU at gendanne hvilken som helst modificeret filer af modulet for denne applikation</string>
     <string name="profile_selinux_domain">Domæne</string>
     <string name="profile_selinux_rules">Regler</string>
     <string name="module_update">Opdatering</string>
@@ -58,4 +58,76 @@
     <string name="failed_to_update_sepolicy">Opdatering af SELinux-regler for: %s fejlede</string>
     <string name="save_log">Gem Logfiler</string>
     <string name="settings_sucompat">Omdiriger su binary</string>
+    <string name="home_kernel">Kerneversion</string>
+    <string name="home_susfs_version">SuSFS-version</string>
+    <string name="home_selinux_status">SELinux-status</string>
+    <string name="home_manager_version">Manager-version</string>
+    <string name="home_seccomp_status">Seccomp-status</string>
+    <string name="seccomp_status_disabled">Deaktiveret</string>
+    <string name="sulog">SU-log</string>
+    <string name="sulog_log_files">Logfiler</string>
+    <string name="seccomp_status_unknown">Ukendt</string>
+    <string name="sulog_failed_to_load">Kunne ikke indlæse SU-log</string>
+    <string name="sulog_enable_action">Aktivér</string>
+    <string name="sulog_filter_title">Filtrer efter type</string>
+    <string name="sulog_filter_root_execve">Root-execve</string>
+    <string name="sulog_filter_sucompat">Klassisk SU</string>
+    <string name="sulog_filter_daemon_restart">Daemon-genstart</string>
+    <string name="sulog_filter_ioctl_grant_root">Tildel root</string>
+    <string name="sulog_drop_count">%s tabt</string>
+    <string name="sulog_event_dropped">Hændelse tabt</string>
+    <string name="sulog_daemon_restart_count">genstart #%s</string>
+    <string name="module_repo">Modulrepo</string>
+    <string name="sulog_entry_unknown_event">Ukendt hændelse</string>
+    <string name="module_sort_star_first">Sortér (Stjerner først)</string>
+    <string name="module_sort_action_first">Sortér (Handling først)</string>
+    <string name="about_app_icon"><![CDATA[Ikonerne er ALLE RETTIGHEDER FORBEHOLDT, og ophavsretten tilhører %1$s]]></string>
+    <string name="get_source_code">Se kildekoden</string>
+    <string name="join_telegram_group">Tilslut fællesskabet</string>
+    <string name="seccomp_status_not_supported">Ikke understøttet</string>
+    <string name="seccomp_status_strict">Streng</string>
+    <string name="seccomp_status_filter">Filter</string>
+    <string name="sulog_unsupported_title">SU-log understøttes ikke</string>
+    <string name="sulog_disabled_title">SU-log er ikke aktiveret</string>
+    <string name="sulog_clean_title">Ryd log</string>
+    <string name="module_sort_enabled_first">Sortér (Aktiveret først)</string>
+    <string name="sulog_search_placeholder">Søg i log</string>
+    <string name="reboot_soft">Blød genstart</string>
+    <string name="install">Installer</string>
+    <string name="get_source_code_detail">Se kildekoden på GitHub</string>
+    <string name="join_telegram_group_detail">Tilslut dig vores Telegram-kanal</string>
+    <string name="magica_name" translatable="false">Magica</string>
+    <string name="settings_adb_root" translatable="false">ADB Root</string>
+    <string name="profile" translatable="false">App Profile</string>
+    <string name="predictive_back_animation_miuix" translatable="false">Miuix</string>
+    <string name="susfs_standard_uname" translatable="false">Uname</string>
+    <string name="dynamic_manager_source_toolkit" translatable="false">KernelSU Toolkit</string>
+    <string name="repo_api_kernel_su" translatable="false">KernelSU Modules API</string>
+    <string name="susfs_kstat_field_ino" translatable="false">ino</string>
+    <string name="susfs_kstat_field_dev" translatable="false">dev</string>
+    <string name="susfs_kstat_field_nlink" translatable="false">nlink</string>
+    <string name="susfs_kstat_field_size" translatable="false">size</string>
+    <string name="susfs_kstat_field_atime" translatable="false">atime</string>
+    <string name="susfs_kstat_field_atime_nsec" translatable="false">atime_nsec</string>
+    <string name="susfs_kstat_field_mtime" translatable="false">mtime</string>
+    <string name="susfs_kstat_field_mtime_nsec" translatable="false">mtime_nsec</string>
+    <string name="susfs_kstat_field_ctime" translatable="false">ctime</string>
+    <string name="susfs_kstat_field_ctime_nsec" translatable="false">ctime_nsec</string>
+    <string name="susfs_kstat_field_blocks" translatable="false">blocks</string>
+    <string name="susfs_kstat_field_blksize" translatable="false">blksize</string>
+    <string name="project_url" translatable="false">https://github.com/Baka-SU/BakaSU</string>
+    <string name="app_version" translatable="false">%1$s (%2$d)</string>
+    <string name="palette_tonal_spot" translatable="false">Tonal Spot</string>
+    <string name="palette_neutral" translatable="false">Neutral</string>
+    <string name="palette_vibrant" translatable="false">Vibrant</string>
+    <string name="palette_expressive" translatable="false">Expressive</string>
+    <string name="palette_rainbow" translatable="false">Rainbow</string>
+    <string name="palette_fruit_salad" translatable="false">Fruit Salad</string>
+    <string name="palette_monochrome" translatable="false">Monochrome</string>
+    <string name="palette_fidelity" translatable="false">Fidelity</string>
+    <string name="palette_content" translatable="false">Content</string>
+    <string name="palette_cmf" translatable="false">CMF</string>
+    <string name="color_spec" translatable="false">Spec %1$s</string>
+    <string name="telegram_group_url" translatable="false">https://t.me/BakaSU_Grp</string>
+    <string name="susfs_standard_cmdline_or_bootconfig" translatable="false">Cmdline / Bootconfig</string>
 </resources>
